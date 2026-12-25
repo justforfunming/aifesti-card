@@ -1,0 +1,25 @@
+{
+ "name": "節日賀卡 2027",
+ "short_name": "節日賀卡",
+ "lang": "zh-Hant",
+ "start_url": "./index.html",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#f0e8d8",
+ "theme_color": "#7d0f14",
+ "description": "揀節日（元旦／農曆新年）、輸入名字，即出 JPG／6 秒短片賀卡；全程本機生成，0 費用。",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}
